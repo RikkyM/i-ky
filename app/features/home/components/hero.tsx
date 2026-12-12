@@ -1,4 +1,4 @@
-import { ArrowUpRight, MessageSquare, Paperclip } from "lucide-react";
+import { ArrowUpRight, Paperclip } from "lucide-react";
 import AnimateSection from "~/components/animate-section";
 import { cn } from "~/lib/utils";
 
@@ -29,7 +29,7 @@ const Hero = () => {
         </p>
       </div>
       <div className="inline-flex flex-wrap items-center gap-2 pt-4 whitespace-nowrap">
-        <button
+        {/* <button
           type="button"
           className={cn(
             "bg-[#1C1917] text-[#FAFAFA] hover:bg-[#484644]",
@@ -38,7 +38,7 @@ const Hero = () => {
         >
           <MessageSquare className="size-4 min-w-4" />
           <span>Let's Talk</span>
-        </button>
+        </button> */}
         <a
           href="/attachments/rikky_mahendra_resume.pdf"
           target="_blank"

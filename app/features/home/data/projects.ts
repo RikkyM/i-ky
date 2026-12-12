@@ -15,6 +15,26 @@ type Projects = {
 export const projects: Projects[] = [
   {
     duration: {
+      start: "2026-10",
+      end: "2026-12",
+    },
+    title: "Sistem Informasi Pelaporan Angkutan Kebersihan (SIPKAK)",
+    description:
+      "Web application for recording, monitoring, and reporting waste collection transport operations.",
+    private: true,
+  },
+  {
+    duration: {
+      start: "2026-07",
+      end: "2026-09",
+    },
+    title: "Sistem Informasi Laporan Bank Sampah (SILABA)",
+    description:
+      "Cross-platform web and mobile hybrid application for managing, monitoring, and reporting waste bank data.",
+    private: true,
+  },
+  {
+    duration: {
       start: "2025-11",
       end: "2025-12",
     },

@@ -2,6 +2,7 @@ import {
   _React,
   Bun,
   CloudflareIcon,
+  DockerIcon,
   DrizzleOrm,
   GithubIcon,
   GitIcon,
@@ -15,6 +16,7 @@ import {
   TailwindIcon,
   TypescriptIcon,
 } from "@dev.icons/react";
+import { TanstackIcon } from "@dev.icons/react/mono";
 import type { ComponentType } from "react";
 import { Commits, Motion, Mysql, Php, Vite } from "~/components/icons";
 
@@ -71,6 +73,10 @@ export const skills: Skills[] = [
         icon: ReactQueryIcon,
         name: "TanStack Query",
       },
+      {
+        icon: TanstackIcon,
+        name: "TanStack Router"
+      }
     ],
   },
   {
@@ -129,6 +135,10 @@ export const skills: Skills[] = [
         icon: CloudflareIcon,
         name: "Cloudflare",
       },
+      {
+        icon: DockerIcon,
+        name: 'Docker'
+      }
     ],
   },
 ];
