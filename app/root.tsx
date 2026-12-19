@@ -1,5 +1,6 @@
 import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 
+import { Analytics } from "@vercel/analytics/remix";
 import type { Route } from "./+types/root";
 import { ErrorPages } from "./routes/404";
 import "./styles/global.css";
@@ -34,6 +35,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <body>
         {children}
         <ScrollRestoration />
+        <Analytics />
         <Scripts />
       </body>
     </html>
